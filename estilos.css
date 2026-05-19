@@ -1,0 +1,448 @@
+/* Aplica estilo para TODOS os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Rolagem */
+}
+
+/* Corpo do site */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow-x: hidden;
+}
+
+main {
+    flex: 1;
+    width: 100%; /* Força com que o rodapé fique no final da página */
+}
+
+/* Cabeçalho */
+header {
+    background: #162440;
+    color: white;
+
+    padding: 1rem 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    /* Flexbox */
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    border-bottom: 4px solid #27ae60;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+}
+
+/* Logo */
+header .logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+
+    /* Links */
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #27ae60; /* Ao passar por cima */
+}
+
+/* Containers */
+.container {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 1.5rem auto;
+
+    background: white;
+
+    padding: 2rem;
+
+    border-radius: 14px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.small-container {
+    max-width: 450px;
+}
+
+/* HERO */
+.hero {
+    display: flex; /* Divide conteúdo em colunas */
+
+    align-items: stretch;
+    justify-content: center;
+
+    gap: 2rem;
+
+    /* Quebra para o celular */
+    flex-wrap: wrap;
+}
+
+/* HERO TEXTO */
+.hero-text {
+    flex: 1;
+
+    min-width: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 1rem 0;
+}
+
+.hero-text h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* HERO IMAGE */
+.hero-image {
+    flex: 1;
+
+    min-width: 280px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background: #e8f5e9;
+
+    padding: 2rem;
+
+    border-radius: 15px;
+
+    min-height: 300px;
+}
+
+.hero-image h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+/* Títulos */
+h1, h2, h3, h4 {
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+/* FORM */
+.form-group {
+    /* Organiza label e input em coluna */
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* Inputs */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 1rem;
+
+    /* Remove borda azul padrão do navegador */
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #27ae60;
+    box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.15);
+}
+
+/* GRID */
+.grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    /* Espaçamento entre colunas */
+    gap: 1rem;
+
+    margin-bottom: 1rem;
+}
+
+/* Botões */
+.btn-group {
+    display: flex;
+    gap: 10px;
+
+    margin-top: 1rem;
+
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    font-weight: bold;
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: #27ae60;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #219150;
+}
+
+.btn-primary:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.btn-secondary {
+    background: #95a5a6;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #7f8c8d;
+}
+
+/* Tabela */
+.table-responsive {
+    overflow-x: auto;
+
+    margin-top: 2rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+
+    padding: 12px;
+
+    text-align: left;
+}
+
+table th {
+    background: #f8f9fa;
+    font-weight: bold;
+}
+
+/* Json */
+#jsonOutput {
+    background: #272822;
+    color: #f8f8f2;
+
+    padding: 1rem;
+
+    border-radius: 6px;
+
+    font-family: monospace;
+
+    white-space: pre-wrap;
+
+    margin-top: 1rem;
+
+    overflow-x: auto;
+}
+
+/* Caixa de mensagem */
+.message-box {
+    padding: 10px;
+
+    border-radius: 6px;
+
+    margin-top: 10px;
+
+    display: none;
+}
+
+.success {
+    display: block;
+
+    background: #d4edda;
+    color: #155724;
+
+    border: 1px solid #c3e6cb;
+}
+
+/* Rodapé */
+footer {
+    background: #162440;
+    color: white;
+
+    padding: 1.5rem 5%;
+
+    margin-top: auto;
+
+    width: 100%;
+}
+
+.footer-content {
+    display: grid;
+
+    /* Cria colunas automáticas responsivas */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+}
+
+.footer-content h3,
+.footer-content h4 {
+    margin-bottom: 10px;
+}
+
+.footer-content a {
+    color: #27ae60;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.footer-content a:hover {
+    color: #2ecc71;
+    text-decoration: underline;
+}
+
+/* Responsividade do site */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Transforma layout horizontal em vertical no celular */
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-image {
+        min-height: 220px;
+    }
+
+    .hero-text h1 {
+        font-size: 1.8rem;
+    }
+
+    .container {
+        width: 95%;
+        padding: 1.5rem;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header .logo {
+        font-size: 1.4rem;
+    }
+
+    .container {
+        padding: 1rem;
+        margin: 1rem auto;
+    }
+
+    table th,
+    table td {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+
+    .hero-text h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-image h2 {
+        font-size: 3rem;
+    }
+}

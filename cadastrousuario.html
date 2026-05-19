@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Usuário - Amigo Fiel</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🐾 Amigo Fiel</div>
+    </header>
+
+    <div class="container small-container">
+        <h2>Cadastro de Usuário</h2>
+        <form id="formUser">
+            <div class="form-group">
+                <label>Nome de Usuário (mín. 4 chars)</label>
+                <input type="text" id="regUser">
+            </div>
+            <!-- Agrupa label + input -->
+            <div class="form-group">
+                <label>Senha (mín. 6 chars)</label>
+                <input type="password" id="regPass">
+            </div>
+            <div class="form-group">
+                <label>Confirmar Senha</label>
+                <!-- Campo para confirmar senha (regPass == regConfirm)-->
+                <input type="password" id="regConfirm">
+            </div>
+            <div class="btn-group">
+                <button type="submit" id="btnRegSave" class="btn btn-primary" disabled>Salvar</button>
+                <button type="reset" class="btn btn-secondary">Limpar</button>
+                <a href="login.html" class="btn btn-secondary">Voltar</a>
+            </div>
+        </form>
+        <div id="regOutput" class="message-box success" style="display: none; margin-top: 15px;">
+            Cadastro realizado! Redirecionando...
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

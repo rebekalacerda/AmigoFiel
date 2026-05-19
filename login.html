@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Amigo Fiel</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🐾 Amigo Fiel</div>
+    </header>
+
+    <!-- Cria uma caixa centralizada para o formulário -->
+    <div class="container small-container">
+        <h2>Acesso ao Sistema</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <label>Usuário</label>
+                <input type="text" id="loginUser" placeholder="Usuário" required>
+            </div>
+            <!-- Agrupa label + input -->
+            <div class="form-group">
+                <label>Senha</label>
+                <input type="password" id="loginPass" placeholder="Senha" required>
+            </div>
+            <!-- Só aparece no caso de usuário invlálido por conta do display: none -->
+           <div id="loginError" class="message-box error" style="display: none; margin-bottom: 15px;">
+            Usuário ou senha inválidos!
+        </div> 
+            <button type="submit" id="btnLogin" class="btn btn-primary" style="width: 100%;" disabled>Entrar</button>
+        </form>
+        <p style="margin-top: 1rem; text-align: center;">
+            Não tem conta? <a href="cadastrousuario.html">Cadastre-se aqui</a>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
